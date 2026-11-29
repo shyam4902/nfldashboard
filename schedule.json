@@ -2365,10 +2365,11 @@
       "city": "",
       "kickoff_utc": "2026-11-29T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "winner": "Cincinnati Bengals",
+      "away_score": 9,
+      "home_score": 19,
+      "week": 12,
+      "status": "final"
     },
     {
       "game_id": "2026-11-29-BAL-HOU",
@@ -2378,10 +2379,11 @@
       "city": "",
       "kickoff_utc": "2026-11-29T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "winner": "Houston Texans",
+      "away_score": 23,
+      "home_score": 26,
+      "week": 12,
+      "status": "final"
     },
     {
       "game_id": "2026-11-29-NYG-IND",
@@ -2391,10 +2393,11 @@
       "city": "",
       "kickoff_utc": "2026-11-29T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "winner": "New York Giants",
+      "away_score": 34,
+      "home_score": 30,
+      "week": 12,
+      "status": "final"
     },
     {
       "game_id": "2026-11-29-TEN-JAX",
@@ -2404,10 +2407,11 @@
       "city": "",
       "kickoff_utc": "2026-11-29T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "winner": "Jacksonville Jaguars",
+      "away_score": 20,
+      "home_score": 37,
+      "week": 12,
+      "status": "final"
     },
     {
       "game_id": "2026-11-29-NYJ-MIA",
@@ -2417,10 +2421,11 @@
       "city": "",
       "kickoff_utc": "2026-11-29T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "winner": "New York Jets",
+      "away_score": 23,
+      "home_score": 12,
+      "week": 12,
+      "status": "final"
     },
     {
       "game_id": "2026-11-29-ATL-MIN",
@@ -2430,10 +2435,11 @@
       "city": "",
       "kickoff_utc": "2026-11-29T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "winner": "Minnesota Vikings",
+      "away_score": 14,
+      "home_score": 28,
+      "week": 12,
+      "status": "final"
     },
     {
       "game_id": "2026-11-29-NE-LAC",
@@ -2444,9 +2450,10 @@
       "kickoff_utc": "2026-11-29T21:05:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "away_score": 28,
+      "home_score": 7,
+      "week": 12,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-11-29-WAS-ARI",
@@ -2457,9 +2464,10 @@
       "kickoff_utc": "2026-11-29T21:25:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "away_score": 7,
+      "home_score": 7,
+      "week": 12,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-11-29-SEA-SF",
@@ -2470,9 +2478,10 @@
       "kickoff_utc": "2026-11-29T21:25:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 12
+      "away_score": 17,
+      "home_score": 3,
+      "week": 12,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-11-29-LV-CLE",
@@ -3710,5 +3719,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-11-28T01:22:55.394Z"
+  "scores_synced_at": "2026-11-29T23:03:41.433Z"
 }
