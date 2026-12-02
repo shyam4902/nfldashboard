@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "total_weeks": 18,
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -2733,6 +2733,19 @@
       "week": 14
     },
     {
+      "game_id": "2026-12-13-KC-CIN",
+      "away_team": "Kansas City Chiefs",
+      "home_team": "Cincinnati Bengals",
+      "venue": "Paycor Stadium",
+      "city": "",
+      "kickoff_utc": "2026-12-13T18:00:00Z",
+      "tv": "",
+      "winner": null,
+      "away_score": null,
+      "home_score": null,
+      "week": 14
+    },
+    {
       "game_id": "2026-12-13-ATL-CLE",
       "away_team": "Atlanta Falcons",
       "home_team": "Cleveland Browns",
@@ -2817,19 +2830,6 @@
       "venue": "Allegiant Stadium",
       "city": "",
       "kickoff_utc": "2026-12-13T21:05:00Z",
-      "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 14
-    },
-    {
-      "game_id": "2026-12-13-KC-CIN",
-      "away_team": "Kansas City Chiefs",
-      "home_team": "Cincinnati Bengals",
-      "venue": "Paycor Stadium",
-      "city": "",
-      "kickoff_utc": "2026-12-13T21:25:00Z",
       "tv": "",
       "winner": null,
       "away_score": null,
