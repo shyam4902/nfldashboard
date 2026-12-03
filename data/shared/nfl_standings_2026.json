@@ -1,7 +1,7 @@
 {
   "artifact": "nfl_standings",
   "season": 2026,
-  "generated_at": "2026-12-01T12:20:06Z",
+  "generated_at": "2026-12-03T12:20:06Z",
   "through_week": 12,
   "completed_games": 179,
   "completed_weeks": [
