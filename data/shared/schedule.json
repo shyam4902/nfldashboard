@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "total_weeks": 18,
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -2519,10 +2519,11 @@
       "city": "",
       "kickoff_utc": "2026-12-04T01:15:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 13
+      "winner": "Kansas City Chiefs",
+      "away_score": 17,
+      "home_score": 10,
+      "week": 13,
+      "status": "final"
     },
     {
       "game_id": "2026-12-06-DET-ATL",
@@ -3721,5 +3722,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-01T10:38:39.926Z"
+  "scores_synced_at": "2026-12-04T07:44:32.216Z"
 }
