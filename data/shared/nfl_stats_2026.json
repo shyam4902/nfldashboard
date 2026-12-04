@@ -1,7 +1,7 @@
 {
   "artifact": "nfl_stats",
   "season": 2026,
-  "generated_at": "2026-12-03T12:20:06Z",
+  "generated_at": "2026-12-04T12:20:06Z",
   "source": "Sleeper weekly stats API (api.sleeper.app/v1/stats/nfl/regular) — free, no key; names and team from the Sleeper player catalogue",
   "source_of_points": "schedule.json completed regular-season results",
   "season_kind": "actual",
@@ -12589,6 +12589,20 @@
       "differential": 69
     },
     {
+      "team": "Kansas City Chiefs",
+      "abbr": "KC",
+      "division": "AFC West",
+      "games": 11,
+      "pass_yards": 2883,
+      "rush_yards": 1416,
+      "total_yards": 4299,
+      "offensive_tds": 34,
+      "points_for": 298,
+      "points_against": 186,
+      "yards_allowed": 3268,
+      "differential": 112
+    },
+    {
       "team": "Carolina Panthers",
       "abbr": "CAR",
       "division": "NFC South",
@@ -12631,20 +12645,6 @@
       "differential": 40
     },
     {
-      "team": "Kansas City Chiefs",
-      "abbr": "KC",
-      "division": "AFC West",
-      "games": 11,
-      "pass_yards": 2883,
-      "rush_yards": 1416,
-      "total_yards": 4299,
-      "offensive_tds": 34,
-      "points_for": 281,
-      "points_against": 176,
-      "yards_allowed": 3268,
-      "differential": 105
-    },
-    {
       "team": "Los Angeles Rams",
       "abbr": "LAR",
       "division": "NFC West",
@@ -12653,10 +12653,10 @@
       "rush_yards": 1571,
       "total_yards": 4347,
       "offensive_tds": 33,
-      "points_for": 274,
-      "points_against": 200,
+      "points_for": 284,
+      "points_against": 217,
       "yards_allowed": 3089,
-      "differential": 74
+      "differential": 67
     },
     {
       "team": "Baltimore Ravens",
