@@ -2687,11 +2687,11 @@
       "city": "",
       "kickoff_utc": "2026-12-07T01:20:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "Pittsburgh Steelers",
       "away_score": 10,
-      "home_score": 7,
+      "home_score": 13,
       "week": 13,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-07-DAL-SEA",
@@ -3734,5 +3734,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-07T03:16:55.789Z"
+  "scores_synced_at": "2026-12-07T04:20:40.161Z"
 }
