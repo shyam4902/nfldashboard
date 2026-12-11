@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "total_weeks": 18,
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -2715,10 +2715,11 @@
       "city": "",
       "kickoff_utc": "2026-12-11T01:15:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 14
+      "winner": "Minnesota Vikings",
+      "away_score": 10,
+      "home_score": 9,
+      "week": 14,
+      "status": "final"
     },
     {
       "game_id": "2026-12-13-TB-BAL",
@@ -3735,5 +3736,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-08T04:13:02.269Z"
+  "scores_synced_at": "2026-12-11T14:50:37.724Z"
 }
