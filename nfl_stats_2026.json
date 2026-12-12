@@ -1,7 +1,7 @@
 {
   "artifact": "nfl_stats",
   "season": 2026,
-  "generated_at": "2026-12-09T12:20:06Z",
+  "generated_at": "2026-12-12T12:20:05Z",
   "source": "Sleeper weekly stats API (api.sleeper.app/v1/stats/nfl/regular) — free, no key; names and team from the Sleeper player catalogue",
   "source_of_points": "schedule.json completed regular-season results",
   "season_kind": "actual",
@@ -13533,6 +13533,20 @@
       "differential": -49
     },
     {
+      "team": "New England Patriots",
+      "abbr": "NE",
+      "division": "AFC East",
+      "games": 12,
+      "pass_yards": 2931,
+      "rush_yards": 1431,
+      "total_yards": 4362,
+      "offensive_tds": 34,
+      "points_for": 291,
+      "points_against": 286,
+      "yards_allowed": 4116,
+      "differential": 5
+    },
+    {
       "team": "Los Angeles Rams",
       "abbr": "LAR",
       "division": "NFC West",
@@ -13573,20 +13587,6 @@
       "points_against": 247,
       "yards_allowed": 3989,
       "differential": 35
-    },
-    {
-      "team": "New England Patriots",
-      "abbr": "NE",
-      "division": "AFC East",
-      "games": 12,
-      "pass_yards": 2931,
-      "rush_yards": 1431,
-      "total_yards": 4362,
-      "offensive_tds": 34,
-      "points_for": 282,
-      "points_against": 276,
-      "yards_allowed": 4116,
-      "differential": 6
     },
     {
       "team": "Seattle Seahawks",
@@ -13659,6 +13659,20 @@
       "differential": 4
     },
     {
+      "team": "Minnesota Vikings",
+      "abbr": "MIN",
+      "division": "NFC North",
+      "games": 12,
+      "pass_yards": 2476,
+      "rush_yards": 1290,
+      "total_yards": 3766,
+      "offensive_tds": 23,
+      "points_for": 254,
+      "points_against": 201,
+      "yards_allowed": 3440,
+      "differential": 53
+    },
+    {
       "team": "Pittsburgh Steelers",
       "abbr": "PIT",
       "division": "AFC North",
@@ -13685,20 +13699,6 @@
       "points_against": 388,
       "yards_allowed": 4408,
       "differential": -141
-    },
-    {
-      "team": "Minnesota Vikings",
-      "abbr": "MIN",
-      "division": "NFC North",
-      "games": 12,
-      "pass_yards": 2476,
-      "rush_yards": 1290,
-      "total_yards": 3766,
-      "offensive_tds": 23,
-      "points_for": 244,
-      "points_against": 192,
-      "yards_allowed": 3440,
-      "differential": 52
     },
     {
       "team": "New Orleans Saints",

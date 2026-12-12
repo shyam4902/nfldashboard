@@ -1,9 +1,9 @@
 {
   "artifact": "nfl_standings",
   "season": 2026,
-  "generated_at": "2026-12-09T12:20:06Z",
-  "through_week": 13,
-  "completed_games": 193,
+  "generated_at": "2026-12-12T12:20:05Z",
+  "through_week": 14,
+  "completed_games": 194,
   "completed_weeks": [
     1,
     2,
@@ -17,7 +17,8 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "source": "schedule.json completed regular-season results (final scores synced from ESPN by the score workflow)",
   "source_of_teams": "nfl_rosters_2026.json team/division catalogue",
@@ -52,13 +53,13 @@
           "division": "AFC East",
           "conference": "AFC",
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "played": 12,
-          "win_pct": 0.583,
-          "points_for": 282,
-          "points_against": 276,
-          "differential": 6,
+          "played": 13,
+          "win_pct": 0.538,
+          "points_for": 291,
+          "points_against": 286,
+          "differential": 5,
           "source": "actual"
         },
         {
@@ -377,6 +378,21 @@
           "source": "actual"
         },
         {
+          "team": "Minnesota Vikings",
+          "abbr": "MIN",
+          "division": "NFC North",
+          "conference": "NFC",
+          "wins": 10,
+          "losses": 3,
+          "ties": 0,
+          "played": 13,
+          "win_pct": 0.769,
+          "points_for": 254,
+          "points_against": 201,
+          "differential": 53,
+          "source": "actual"
+        },
+        {
           "team": "Detroit Lions",
           "abbr": "DET",
           "division": "NFC North",
@@ -389,21 +405,6 @@
           "points_for": 343,
           "points_against": 271,
           "differential": 72,
-          "source": "actual"
-        },
-        {
-          "team": "Minnesota Vikings",
-          "abbr": "MIN",
-          "division": "NFC North",
-          "conference": "NFC",
-          "wins": 9,
-          "losses": 3,
-          "ties": 0,
-          "played": 12,
-          "win_pct": 0.75,
-          "points_for": 244,
-          "points_against": 192,
-          "differential": 52,
           "source": "actual"
         },
         {
@@ -862,14 +863,14 @@
       "abbr": "MIN",
       "division": "NFC North",
       "conference": "NFC",
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
-      "played": 12,
-      "win_pct": 0.75,
-      "points_for": 244,
-      "points_against": 192,
-      "differential": 52,
+      "played": 13,
+      "win_pct": 0.769,
+      "points_for": 254,
+      "points_against": 201,
+      "differential": 53,
       "source": "actual"
     },
     {
@@ -878,13 +879,13 @@
       "division": "AFC East",
       "conference": "AFC",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "played": 12,
-      "win_pct": 0.583,
-      "points_for": 282,
-      "points_against": 276,
-      "differential": 6,
+      "played": 13,
+      "win_pct": 0.538,
+      "points_for": 291,
+      "points_against": 286,
+      "differential": 5,
       "source": "actual"
     },
     {
