@@ -3177,6 +3177,32 @@
       "week": 16
     },
     {
+      "game_id": "2026-12-26-CIN-IND",
+      "away_team": "Cincinnati Bengals",
+      "home_team": "Indianapolis Colts",
+      "venue": "Lucas Oil Stadium",
+      "city": "",
+      "kickoff_utc": "2026-12-26T21:30:00Z",
+      "tv": "",
+      "winner": null,
+      "away_score": null,
+      "home_score": null,
+      "week": 16
+    },
+    {
+      "game_id": "2026-12-26-WAS-MIN",
+      "away_team": "Washington Commanders",
+      "home_team": "Minnesota Vikings",
+      "venue": "U.S. Bank Stadium",
+      "city": "",
+      "kickoff_utc": "2026-12-27T01:00:00Z",
+      "tv": "",
+      "winner": null,
+      "away_score": null,
+      "home_score": null,
+      "week": 16
+    },
+    {
       "game_id": "2026-12-27-TB-ATL",
       "away_team": "Tampa Bay Buccaneers",
       "home_team": "Atlanta Falcons",
@@ -3203,36 +3229,10 @@
       "week": 16
     },
     {
-      "game_id": "2026-12-27-CIN-IND",
-      "away_team": "Cincinnati Bengals",
-      "home_team": "Indianapolis Colts",
-      "venue": "Lucas Oil Stadium",
-      "city": "",
-      "kickoff_utc": "2026-12-27T18:00:00Z",
-      "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
-    },
-    {
       "game_id": "2026-12-27-LAC-MIA",
       "away_team": "Los Angeles Chargers",
       "home_team": "Miami Dolphins",
       "venue": "Hard Rock Stadium",
-      "city": "",
-      "kickoff_utc": "2026-12-27T18:00:00Z",
-      "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
-    },
-    {
-      "game_id": "2026-12-27-WAS-MIN",
-      "away_team": "Washington Commanders",
-      "home_team": "Minnesota Vikings",
-      "venue": "U.S. Bank Stadium",
       "city": "",
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
