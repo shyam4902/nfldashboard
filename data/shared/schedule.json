@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "week": 14,
+  "week": 15,
   "total_weeks": 18,
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -2911,10 +2911,11 @@
       "city": "",
       "kickoff_utc": "2026-12-15T01:15:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 14
+      "winner": "Jacksonville Jaguars",
+      "away_score": 9,
+      "home_score": 27,
+      "week": 14,
+      "status": "final"
     },
     {
       "game_id": "2026-12-17-SF-LAC",
@@ -3749,5 +3750,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-14T04:56:33.970Z"
+  "scores_synced_at": "2026-12-15T16:38:38.359Z"
 }
