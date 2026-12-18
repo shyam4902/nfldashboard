@@ -1,7 +1,7 @@
 {
   "artifact": "nfl_stats",
   "season": 2026,
-  "generated_at": "2026-12-17T12:20:06Z",
+  "generated_at": "2026-12-18T12:20:06Z",
   "source": "Sleeper weekly stats API (api.sleeper.app/v1/stats/nfl/regular) — free, no key; names and team from the Sleeper player catalogue",
   "source_of_points": "schedule.json completed regular-season results",
   "season_kind": "actual",
@@ -14267,10 +14267,10 @@
       "rush_yards": 1779,
       "total_yards": 5158,
       "offensive_tds": 51,
-      "points_for": 396,
-      "points_against": 258,
+      "points_for": 427,
+      "points_against": 279,
       "yards_allowed": 3964,
-      "differential": 138
+      "differential": 148
     },
     {
       "team": "Buffalo Bills",
@@ -14637,6 +14637,20 @@
       "differential": 53
     },
     {
+      "team": "Los Angeles Chargers",
+      "abbr": "LAC",
+      "division": "AFC West",
+      "games": 13,
+      "pass_yards": 2516,
+      "rush_yards": 1550,
+      "total_yards": 4066,
+      "offensive_tds": 23,
+      "points_for": 252,
+      "points_against": 370,
+      "yards_allowed": 4490,
+      "differential": -118
+    },
+    {
       "team": "Arizona Cardinals",
       "abbr": "ARI",
       "division": "NFC West",
@@ -14677,20 +14691,6 @@
       "points_against": 333,
       "yards_allowed": 4610,
       "differential": -93
-    },
-    {
-      "team": "Los Angeles Chargers",
-      "abbr": "LAC",
-      "division": "AFC West",
-      "games": 13,
-      "pass_yards": 2516,
-      "rush_yards": 1550,
-      "total_yards": 4066,
-      "offensive_tds": 23,
-      "points_for": 231,
-      "points_against": 339,
-      "yards_allowed": 4490,
-      "differential": -108
     },
     {
       "team": "Miami Dolphins",
