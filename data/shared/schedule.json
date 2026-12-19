@@ -2940,9 +2940,10 @@
       "kickoff_utc": "2026-12-19T22:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 9,
+      "home_score": 17,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-19-CHI-BUF",
@@ -3751,5 +3752,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-18T05:00:28.681Z"
+  "scores_synced_at": "2026-12-19T23:48:49.488Z"
 }
