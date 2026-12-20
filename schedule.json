@@ -2968,9 +2968,10 @@
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 13,
+      "home_score": 31,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-MIA-GB",
@@ -2981,9 +2982,10 @@
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 7,
+      "home_score": 14,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-JAX-HOU",
@@ -2994,9 +2996,10 @@
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 13,
+      "home_score": 3,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-CLE-NYG",
@@ -3007,9 +3010,10 @@
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 10,
+      "home_score": 6,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-BAL-PIT",
@@ -3020,9 +3024,10 @@
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 7,
+      "home_score": 10,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-NO-TB",
@@ -3033,9 +3038,10 @@
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 6,
+      "home_score": 10,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-IND-TEN",
@@ -3046,9 +3052,10 @@
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 7,
+      "home_score": 20,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-ATL-WAS",
@@ -3059,9 +3066,10 @@
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 7,
+      "home_score": 7,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-NYJ-ARI",
@@ -3753,5 +3761,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-20T04:43:45.054Z"
+  "scores_synced_at": "2026-12-20T19:55:11.376Z"
 }
