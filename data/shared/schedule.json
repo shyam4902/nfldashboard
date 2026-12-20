@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "total_weeks": 18,
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -2939,11 +2939,11 @@
       "city": "",
       "kickoff_utc": "2026-12-19T22:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 9,
+      "winner": "Seattle Seahawks",
+      "away_score": 25,
       "home_score": 17,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-19-CHI-BUF",
@@ -2953,10 +2953,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T01:20:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "winner": "Buffalo Bills",
+      "away_score": 28,
+      "home_score": 34,
+      "week": 15,
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-CIN-CAR",
@@ -3752,5 +3753,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-19T23:48:49.488Z"
+  "scores_synced_at": "2026-12-20T04:43:45.054Z"
 }
