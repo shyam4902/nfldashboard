@@ -3080,8 +3080,8 @@
       "kickoff_utc": "2026-12-20T21:05:00Z",
       "tv": "",
       "winner": null,
-      "away_score": 27,
-      "home_score": 0,
+      "away_score": 35,
+      "home_score": 14,
       "week": 15,
       "status": "in_progress"
     },
@@ -3094,8 +3094,8 @@
       "kickoff_utc": "2026-12-20T21:25:00Z",
       "tv": "",
       "winner": null,
-      "away_score": 13,
-      "home_score": 16,
+      "away_score": 20,
+      "home_score": 23,
       "week": 15,
       "status": "in_progress"
     },
@@ -3109,7 +3109,7 @@
       "tv": "",
       "winner": null,
       "away_score": 24,
-      "home_score": 20,
+      "home_score": 27,
       "week": 15,
       "status": "in_progress"
     },
@@ -3764,5 +3764,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-20T23:20:35.647Z"
+  "scores_synced_at": "2026-12-20T23:48:21.980Z"
 }
