@@ -1,7 +1,7 @@
 {
   "artifact": "nfl_stats",
   "season": 2026,
-  "generated_at": "2026-12-18T12:20:06Z",
+  "generated_at": "2026-12-20T12:20:06Z",
   "source": "Sleeper weekly stats API (api.sleeper.app/v1/stats/nfl/regular) — free, no key; names and team from the Sleeper player catalogue",
   "source_of_points": "schedule.json completed regular-season results",
   "season_kind": "actual",
@@ -6895,7 +6895,7 @@
           "player_id": "11439",
           "name": "Jaleel McLaughlin",
           "pos": "RB",
-          "team": "LAC",
+          "team": null,
           "games": 1,
           "rush_yd": 41,
           "rush_td": 0,
@@ -14281,10 +14281,24 @@
       "rush_yards": 1910,
       "total_yards": 5021,
       "offensive_tds": 45,
-      "points_for": 390,
-      "points_against": 281,
+      "points_for": 424,
+      "points_against": 309,
       "yards_allowed": 4226,
-      "differential": 109
+      "differential": 115
+    },
+    {
+      "team": "Chicago Bears",
+      "abbr": "CHI",
+      "division": "NFC North",
+      "games": 13,
+      "pass_yards": 3292,
+      "rush_yards": 1775,
+      "total_yards": 5067,
+      "offensive_tds": 41,
+      "points_for": 385,
+      "points_against": 298,
+      "yards_allowed": 4304,
+      "differential": 87
     },
     {
       "team": "Dallas Cowboys",
@@ -14343,20 +14357,6 @@
       "differential": 137
     },
     {
-      "team": "Chicago Bears",
-      "abbr": "CHI",
-      "division": "NFC North",
-      "games": 13,
-      "pass_yards": 3292,
-      "rush_yards": 1775,
-      "total_yards": 5067,
-      "offensive_tds": 41,
-      "points_for": 357,
-      "points_against": 264,
-      "yards_allowed": 4304,
-      "differential": 93
-    },
-    {
       "team": "Cincinnati Bengals",
       "abbr": "CIN",
       "division": "AFC North",
@@ -14369,6 +14369,20 @@
       "points_against": 271,
       "yards_allowed": 4488,
       "differential": 86
+    },
+    {
+      "team": "Seattle Seahawks",
+      "abbr": "SEA",
+      "division": "NFC West",
+      "games": 13,
+      "pass_yards": 2911,
+      "rush_yards": 1602,
+      "total_yards": 4513,
+      "offensive_tds": 36,
+      "points_for": 339,
+      "points_against": 232,
+      "yards_allowed": 3174,
+      "differential": 107
     },
     {
       "team": "Kansas City Chiefs",
@@ -14397,20 +14411,6 @@
       "points_against": 280,
       "yards_allowed": 4301,
       "differential": 34
-    },
-    {
-      "team": "Seattle Seahawks",
-      "abbr": "SEA",
-      "division": "NFC West",
-      "games": 13,
-      "pass_yards": 2911,
-      "rush_yards": 1602,
-      "total_yards": 4513,
-      "offensive_tds": 36,
-      "points_for": 314,
-      "points_against": 215,
-      "yards_allowed": 3174,
-      "differential": 99
     },
     {
       "team": "Green Bay Packers",
@@ -14609,6 +14609,20 @@
       "differential": 20
     },
     {
+      "team": "Philadelphia Eagles",
+      "abbr": "PHI",
+      "division": "NFC East",
+      "games": 13,
+      "pass_yards": 2483,
+      "rush_yards": 1159,
+      "total_yards": 3642,
+      "offensive_tds": 29,
+      "points_for": 261,
+      "points_against": 366,
+      "yards_allowed": 4695,
+      "differential": -105
+    },
+    {
       "team": "Cleveland Browns",
       "abbr": "CLE",
       "division": "AFC North",
@@ -14663,20 +14677,6 @@
       "points_against": 388,
       "yards_allowed": 4408,
       "differential": -141
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "abbr": "PHI",
-      "division": "NFC East",
-      "games": 13,
-      "pass_yards": 2483,
-      "rush_yards": 1159,
-      "total_yards": 3642,
-      "offensive_tds": 29,
-      "points_for": 244,
-      "points_against": 341,
-      "yards_allowed": 4695,
-      "differential": -97
     },
     {
       "team": "Atlanta Falcons",
