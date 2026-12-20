@@ -2967,11 +2967,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 13,
-      "home_score": 38,
+      "winner": "Carolina Panthers",
+      "away_score": 20,
+      "home_score": 45,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-MIA-GB",
@@ -2981,11 +2981,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "Green Bay Packers",
       "away_score": 7,
-      "home_score": 21,
+      "home_score": 28,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-JAX-HOU",
@@ -2995,11 +2995,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "Jacksonville Jaguars",
       "away_score": 16,
       "home_score": 10,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-CLE-NYG",
@@ -3009,11 +3009,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 10,
-      "home_score": 14,
+      "winner": "New York Giants",
+      "away_score": 13,
+      "home_score": 21,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-BAL-PIT",
@@ -3023,11 +3023,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 7,
-      "home_score": 10,
+      "winner": "TIE",
+      "away_score": 13,
+      "home_score": 13,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-NO-TB",
@@ -3037,11 +3037,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 25,
-      "home_score": 17,
+      "winner": "New Orleans Saints",
+      "away_score": 32,
+      "home_score": 20,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-IND-TEN",
@@ -3051,11 +3051,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "Tennessee Titans",
       "away_score": 14,
       "home_score": 20,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-ATL-WAS",
@@ -3065,11 +3065,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 14,
+      "winner": "Atlanta Falcons",
+      "away_score": 22,
       "home_score": 21,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-NYJ-ARI",
@@ -3080,9 +3080,10 @@
       "kickoff_utc": "2026-12-20T21:05:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 27,
+      "home_score": 0,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-DAL-LA",
@@ -3093,9 +3094,10 @@
       "kickoff_utc": "2026-12-20T21:25:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 13,
+      "home_score": 16,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-DEN-LV",
@@ -3106,9 +3108,10 @@
       "kickoff_utc": "2026-12-20T21:25:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 24,
+      "home_score": 20,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-20-DET-MIN",
@@ -3761,5 +3764,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-20T20:32:41.802Z"
+  "scores_synced_at": "2026-12-20T23:20:35.647Z"
 }
