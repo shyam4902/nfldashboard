@@ -3121,11 +3121,11 @@
       "city": "",
       "kickoff_utc": "2026-12-21T01:20:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 10,
-      "home_score": 10,
+      "winner": "Detroit Lions",
+      "away_score": 27,
+      "home_score": 24,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-21-NE-KC",
@@ -3765,5 +3765,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-21T02:44:32.905Z"
+  "scores_synced_at": "2026-12-21T05:14:27.652Z"
 }
