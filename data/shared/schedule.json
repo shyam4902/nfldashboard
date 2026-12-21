@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "total_weeks": 18,
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -3079,11 +3079,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T21:05:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "New York Jets",
       "away_score": 35,
       "home_score": 14,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-DAL-LA",
@@ -3093,11 +3093,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T21:25:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 20,
-      "home_score": 23,
+      "winner": "Los Angeles Rams",
+      "away_score": 23,
+      "home_score": 30,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-DEN-LV",
@@ -3107,11 +3107,11 @@
       "city": "",
       "kickoff_utc": "2026-12-20T21:25:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 24,
-      "home_score": 27,
+      "winner": "Denver Broncos",
+      "away_score": 31,
+      "home_score": 30,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-20-DET-MIN",
@@ -3122,9 +3122,10 @@
       "kickoff_utc": "2026-12-21T01:20:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 15
+      "away_score": 10,
+      "home_score": 10,
+      "week": 15,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-21-NE-KC",
@@ -3764,5 +3765,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-20T23:48:21.980Z"
+  "scores_synced_at": "2026-12-21T02:44:32.905Z"
 }
