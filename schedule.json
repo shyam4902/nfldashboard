@@ -3135,11 +3135,11 @@
       "city": "",
       "kickoff_utc": "2026-12-22T01:15:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 13,
+      "winner": "New England Patriots",
+      "away_score": 23,
       "home_score": 20,
       "week": 15,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-24-HOU-PHI",
@@ -3766,5 +3766,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-22T03:47:23.687Z"
+  "scores_synced_at": "2026-12-22T11:18:52.864Z"
 }
