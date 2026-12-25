@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "total_weeks": 18,
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -3150,9 +3150,10 @@
       "kickoff_utc": "2026-12-25T01:15:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 7,
+      "home_score": 7,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-25-GB-CHI",
@@ -3363,6 +3364,32 @@
       "week": 17
     },
     {
+      "game_id": "2027-01-02-WAS-JAX",
+      "away_team": "Washington Commanders",
+      "home_team": "Jacksonville Jaguars",
+      "venue": "EverBank Stadium",
+      "city": "",
+      "kickoff_utc": "2027-01-02T21:30:00Z",
+      "tv": "",
+      "winner": null,
+      "away_score": null,
+      "home_score": null,
+      "week": 17
+    },
+    {
+      "game_id": "2027-01-02-KC-LAC",
+      "away_team": "Kansas City Chiefs",
+      "home_team": "Los Angeles Chargers",
+      "venue": "SoFi Stadium",
+      "city": "",
+      "kickoff_utc": "2027-01-03T01:00:00Z",
+      "tv": "",
+      "winner": null,
+      "away_score": null,
+      "home_score": null,
+      "week": 17
+    },
+    {
       "game_id": "2027-01-03-NO-ATL",
       "away_team": "New Orleans Saints",
       "home_team": "Atlanta Falcons",
@@ -3415,49 +3442,10 @@
       "week": 17
     },
     {
-      "game_id": "2027-01-03-WAS-JAX",
-      "away_team": "Washington Commanders",
-      "home_team": "Jacksonville Jaguars",
-      "venue": "EverBank Stadium",
-      "city": "",
-      "kickoff_utc": "2027-01-03T18:00:00Z",
-      "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 17
-    },
-    {
-      "game_id": "2027-01-03-KC-LAC",
-      "away_team": "Kansas City Chiefs",
-      "home_team": "Los Angeles Chargers",
-      "venue": "SoFi Stadium",
-      "city": "",
-      "kickoff_utc": "2027-01-03T18:00:00Z",
-      "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 17
-    },
-    {
       "game_id": "2027-01-03-BUF-MIA",
       "away_team": "Buffalo Bills",
       "home_team": "Miami Dolphins",
       "venue": "Hard Rock Stadium",
-      "city": "",
-      "kickoff_utc": "2027-01-03T18:00:00Z",
-      "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 17
-    },
-    {
-      "game_id": "2027-01-03-DEN-NE",
-      "away_team": "Denver Broncos",
-      "home_team": "New England Patriots",
-      "venue": "Gillette Stadium",
       "city": "",
       "kickoff_utc": "2027-01-03T18:00:00Z",
       "tv": "",
@@ -3536,6 +3524,19 @@
       "away_team": "Philadelphia Eagles",
       "home_team": "San Francisco 49ers",
       "venue": "Levi's Stadium",
+      "city": "",
+      "kickoff_utc": "2027-01-03T21:25:00Z",
+      "tv": "",
+      "winner": null,
+      "away_score": null,
+      "home_score": null,
+      "week": 17
+    },
+    {
+      "game_id": "2027-01-03-DEN-NE",
+      "away_team": "Denver Broncos",
+      "home_team": "New England Patriots",
+      "venue": "Gillette Stadium",
       "city": "",
       "kickoff_utc": "2027-01-04T01:20:00Z",
       "tv": "",
@@ -3766,5 +3767,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-22T11:18:52.864Z"
+  "scores_synced_at": "2026-12-25T02:22:29.252Z"
 }
