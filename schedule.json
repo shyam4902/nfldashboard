@@ -3149,11 +3149,11 @@
       "city": "",
       "kickoff_utc": "2026-12-25T01:15:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 7,
-      "home_score": 7,
+      "winner": "Houston Texans",
+      "away_score": 17,
+      "home_score": 13,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-25-GB-CHI",
@@ -3767,5 +3767,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-25T02:22:29.252Z"
+  "scores_synced_at": "2026-12-25T10:11:28.971Z"
 }
