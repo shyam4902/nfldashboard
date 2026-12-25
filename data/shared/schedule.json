@@ -3163,10 +3163,11 @@
       "city": "",
       "kickoff_utc": "2026-12-25T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "winner": "Chicago Bears",
+      "away_score": 19,
+      "home_score": 21,
+      "week": 16,
+      "status": "final"
     },
     {
       "game_id": "2026-12-25-BUF-DEN",
@@ -3177,9 +3178,10 @@
       "kickoff_utc": "2026-12-25T21:30:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 10,
+      "home_score": 3,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-25-LA-SEA",
@@ -3767,5 +3769,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-25T10:11:28.971Z"
+  "scores_synced_at": "2026-12-25T22:43:09.192Z"
 }
