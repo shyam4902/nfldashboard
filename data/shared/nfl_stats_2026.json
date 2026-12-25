@@ -1,7 +1,7 @@
 {
   "artifact": "nfl_stats",
   "season": 2026,
-  "generated_at": "2026-12-22T12:20:05Z",
+  "generated_at": "2026-12-25T12:20:06Z",
   "source": "Sleeper weekly stats API (api.sleeper.app/v1/stats/nfl/regular) — free, no key; names and team from the Sleeper player catalogue",
   "source_of_points": "schedule.json completed regular-season results",
   "season_kind": "actual",
@@ -15263,6 +15263,20 @@
       "differential": 143
     },
     {
+      "team": "Houston Texans",
+      "abbr": "HOU",
+      "division": "AFC South",
+      "games": 14,
+      "pass_yards": 3746,
+      "rush_yards": 1194,
+      "total_yards": 4940,
+      "offensive_tds": 33,
+      "points_for": 341,
+      "points_against": 309,
+      "yards_allowed": 4534,
+      "differential": 32
+    },
+    {
       "team": "Las Vegas Raiders",
       "abbr": "LV",
       "division": "AFC West",
@@ -15345,20 +15359,6 @@
       "points_against": 267,
       "yards_allowed": 4126,
       "differential": 59
-    },
-    {
-      "team": "Houston Texans",
-      "abbr": "HOU",
-      "division": "AFC South",
-      "games": 14,
-      "pass_yards": 3746,
-      "rush_yards": 1194,
-      "total_yards": 4940,
-      "offensive_tds": 33,
-      "points_for": 324,
-      "points_against": 296,
-      "yards_allowed": 4534,
-      "differential": 28
     },
     {
       "team": "Tampa Bay Buccaneers",
@@ -15515,6 +15515,20 @@
       "differential": 20
     },
     {
+      "team": "Philadelphia Eagles",
+      "abbr": "PHI",
+      "division": "NFC East",
+      "games": 14,
+      "pass_yards": 2737,
+      "rush_yards": 1291,
+      "total_yards": 4028,
+      "offensive_tds": 31,
+      "points_for": 274,
+      "points_against": 383,
+      "yards_allowed": 5027,
+      "differential": -109
+    },
+    {
       "team": "Cleveland Browns",
       "abbr": "CLE",
       "division": "AFC North",
@@ -15555,20 +15569,6 @@
       "points_against": 423,
       "yards_allowed": 4823,
       "differential": -162
-    },
-    {
-      "team": "Philadelphia Eagles",
-      "abbr": "PHI",
-      "division": "NFC East",
-      "games": 14,
-      "pass_yards": 2737,
-      "rush_yards": 1291,
-      "total_yards": 4028,
-      "offensive_tds": 31,
-      "points_for": 261,
-      "points_against": 366,
-      "yards_allowed": 5027,
-      "differential": -105
     },
     {
       "team": "Los Angeles Chargers",
