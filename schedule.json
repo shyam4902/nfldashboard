@@ -3191,11 +3191,11 @@
       "city": "",
       "kickoff_utc": "2026-12-26T01:15:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 10,
-      "home_score": 10,
+      "winner": "Seattle Seahawks",
+      "away_score": 13,
+      "home_score": 20,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-26-CIN-IND",
@@ -3770,5 +3770,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-26T02:52:39.345Z"
+  "scores_synced_at": "2026-12-26T09:41:48.771Z"
 }
