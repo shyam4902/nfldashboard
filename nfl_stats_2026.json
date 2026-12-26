@@ -1,7 +1,7 @@
 {
   "artifact": "nfl_stats",
   "season": 2026,
-  "generated_at": "2026-12-25T12:20:06Z",
+  "generated_at": "2026-12-26T12:20:05Z",
   "source": "Sleeper weekly stats API (api.sleeper.app/v1/stats/nfl/regular) — free, no key; names and team from the Sleeper player catalogue",
   "source_of_points": "schedule.json completed regular-season results",
   "season_kind": "actual",
@@ -15151,6 +15151,20 @@
   },
   "team_totals": [
     {
+      "team": "Buffalo Bills",
+      "abbr": "BUF",
+      "division": "AFC East",
+      "games": 14,
+      "pass_yards": 3407,
+      "rush_yards": 2079,
+      "total_yards": 5486,
+      "offensive_tds": 49,
+      "points_for": 448,
+      "points_against": 329,
+      "yards_allowed": 4691,
+      "differential": 119
+    },
+    {
       "team": "San Francisco 49ers",
       "abbr": "SF",
       "division": "NFC West",
@@ -15163,20 +15177,6 @@
       "points_against": 279,
       "yards_allowed": 4283,
       "differential": 148
-    },
-    {
-      "team": "Buffalo Bills",
-      "abbr": "BUF",
-      "division": "AFC East",
-      "games": 14,
-      "pass_yards": 3407,
-      "rush_yards": 2079,
-      "total_yards": 5486,
-      "offensive_tds": 49,
-      "points_for": 424,
-      "points_against": 309,
-      "yards_allowed": 4691,
-      "differential": 115
     },
     {
       "team": "Dallas Cowboys",
@@ -15207,6 +15207,20 @@
       "differential": 32
     },
     {
+      "team": "Chicago Bears",
+      "abbr": "CHI",
+      "division": "NFC North",
+      "games": 14,
+      "pass_yards": 3683,
+      "rush_yards": 1890,
+      "total_yards": 5573,
+      "offensive_tds": 45,
+      "points_for": 406,
+      "points_against": 317,
+      "yards_allowed": 4748,
+      "differential": 89
+    },
+    {
       "team": "Detroit Lions",
       "abbr": "DET",
       "division": "NFC North",
@@ -15219,20 +15233,6 @@
       "points_against": 319,
       "yards_allowed": 4606,
       "differential": 82
-    },
-    {
-      "team": "Chicago Bears",
-      "abbr": "CHI",
-      "division": "NFC North",
-      "games": 14,
-      "pass_yards": 3683,
-      "rush_yards": 1890,
-      "total_yards": 5573,
-      "offensive_tds": 45,
-      "points_for": 385,
-      "points_against": 298,
-      "yards_allowed": 4748,
-      "differential": 87
     },
     {
       "team": "Cincinnati Bengals",
@@ -15263,6 +15263,48 @@
       "differential": 143
     },
     {
+      "team": "Seattle Seahawks",
+      "abbr": "SEA",
+      "division": "NFC West",
+      "games": 14,
+      "pass_yards": 3132,
+      "rush_yards": 1730,
+      "total_yards": 4862,
+      "offensive_tds": 38,
+      "points_for": 359,
+      "points_against": 245,
+      "yards_allowed": 3537,
+      "differential": 114
+    },
+    {
+      "team": "Denver Broncos",
+      "abbr": "DEN",
+      "division": "AFC West",
+      "games": 14,
+      "pass_yards": 3036,
+      "rush_yards": 1294,
+      "total_yards": 4330,
+      "offensive_tds": 37,
+      "points_for": 357,
+      "points_against": 323,
+      "yards_allowed": 4670,
+      "differential": 34
+    },
+    {
+      "team": "Green Bay Packers",
+      "abbr": "GB",
+      "division": "NFC North",
+      "games": 14,
+      "pass_yards": 3891,
+      "rush_yards": 1116,
+      "total_yards": 5007,
+      "offensive_tds": 39,
+      "points_for": 356,
+      "points_against": 335,
+      "yards_allowed": 4488,
+      "differential": 21
+    },
+    {
       "team": "Houston Texans",
       "abbr": "HOU",
       "division": "AFC South",
@@ -15291,18 +15333,18 @@
       "differential": -73
     },
     {
-      "team": "Seattle Seahawks",
-      "abbr": "SEA",
+      "team": "Los Angeles Rams",
+      "abbr": "LAR",
       "division": "NFC West",
       "games": 14,
-      "pass_yards": 3132,
-      "rush_yards": 1730,
-      "total_yards": 4862,
+      "pass_yards": 3318,
+      "rush_yards": 2021,
+      "total_yards": 5339,
       "offensive_tds": 38,
       "points_for": 339,
-      "points_against": 232,
-      "yards_allowed": 3537,
-      "differential": 107
+      "points_against": 287,
+      "yards_allowed": 4126,
+      "differential": 52
     },
     {
       "team": "Kansas City Chiefs",
@@ -15317,48 +15359,6 @@
       "points_against": 239,
       "yards_allowed": 4172,
       "differential": 99
-    },
-    {
-      "team": "Denver Broncos",
-      "abbr": "DEN",
-      "division": "AFC West",
-      "games": 14,
-      "pass_yards": 3036,
-      "rush_yards": 1294,
-      "total_yards": 4330,
-      "offensive_tds": 37,
-      "points_for": 337,
-      "points_against": 299,
-      "yards_allowed": 4670,
-      "differential": 38
-    },
-    {
-      "team": "Green Bay Packers",
-      "abbr": "GB",
-      "division": "NFC North",
-      "games": 14,
-      "pass_yards": 3891,
-      "rush_yards": 1116,
-      "total_yards": 5007,
-      "offensive_tds": 39,
-      "points_for": 337,
-      "points_against": 314,
-      "yards_allowed": 4488,
-      "differential": 23
-    },
-    {
-      "team": "Los Angeles Rams",
-      "abbr": "LAR",
-      "division": "NFC West",
-      "games": 14,
-      "pass_yards": 3318,
-      "rush_yards": 2021,
-      "total_yards": 5339,
-      "offensive_tds": 38,
-      "points_for": 326,
-      "points_against": 267,
-      "yards_allowed": 4126,
-      "differential": 59
     },
     {
       "team": "Tampa Bay Buccaneers",
