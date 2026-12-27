@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "total_weeks": 18,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -3206,9 +3206,10 @@
       "kickoff_utc": "2026-12-26T21:30:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 41,
+      "home_score": 23,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-26-WAS-MIN",
@@ -3770,5 +3771,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-26T09:41:48.771Z"
+  "scores_synced_at": "2026-12-27T00:32:12.952Z"
 }
