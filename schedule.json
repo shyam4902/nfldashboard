@@ -3205,11 +3205,11 @@
       "city": "",
       "kickoff_utc": "2026-12-26T21:30:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "Cincinnati Bengals",
       "away_score": 41,
       "home_score": 23,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-26-WAS-MIN",
@@ -3219,10 +3219,11 @@
       "city": "",
       "kickoff_utc": "2026-12-27T01:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "winner": "Washington Commanders",
+      "away_score": 17,
+      "home_score": 10,
+      "week": 16,
+      "status": "final"
     },
     {
       "game_id": "2026-12-27-TB-ATL",
@@ -3771,5 +3772,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-27T00:32:12.952Z"
+  "scores_synced_at": "2026-12-27T06:59:57.644Z"
 }
