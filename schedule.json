@@ -3233,11 +3233,11 @@
       "city": "",
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 20,
-      "home_score": 6,
+      "winner": "Tampa Bay Buccaneers",
+      "away_score": 26,
+      "home_score": 9,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-27-CLE-BAL",
@@ -3248,8 +3248,8 @@
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": 6,
-      "home_score": 13,
+      "away_score": 20,
+      "home_score": 20,
       "week": 16,
       "status": "in_progress"
     },
@@ -3261,11 +3261,11 @@
       "city": "",
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 12,
-      "home_score": 7,
+      "winner": "Los Angeles Chargers",
+      "away_score": 22,
+      "home_score": 20,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-27-ARI-NO",
@@ -3275,11 +3275,11 @@
       "city": "",
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "New Orleans Saints",
       "away_score": 16,
-      "home_score": 21,
+      "home_score": 41,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-27-NE-NYJ",
@@ -3289,11 +3289,11 @@
       "city": "",
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "New York Jets",
       "away_score": 0,
-      "home_score": 17,
+      "home_score": 34,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-27-CAR-PIT",
@@ -3303,11 +3303,11 @@
       "city": "",
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 7,
-      "home_score": 0,
+      "winner": "Carolina Panthers",
+      "away_score": 16,
+      "home_score": 6,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-27-TEN-LV",
@@ -3318,9 +3318,10 @@
       "kickoff_utc": "2026-12-27T21:05:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 0,
+      "home_score": 0,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-27-SF-KC",
@@ -3778,5 +3779,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-27T19:35:42.620Z"
+  "scores_synced_at": "2026-12-27T21:23:11.823Z"
 }
