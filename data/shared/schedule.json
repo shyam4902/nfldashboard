@@ -3234,9 +3234,10 @@
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 20,
+      "home_score": 6,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-27-CLE-BAL",
@@ -3247,9 +3248,10 @@
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 6,
+      "home_score": 13,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-27-LAC-MIA",
@@ -3260,9 +3262,10 @@
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 12,
+      "home_score": 7,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-27-ARI-NO",
@@ -3273,9 +3276,10 @@
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 16,
+      "home_score": 21,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-27-NE-NYJ",
@@ -3286,9 +3290,10 @@
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 0,
+      "home_score": 17,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-27-CAR-PIT",
@@ -3299,9 +3304,10 @@
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 7,
+      "home_score": 0,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-27-TEN-LV",
@@ -3772,5 +3778,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-27T06:59:57.644Z"
+  "scores_synced_at": "2026-12-27T19:35:42.620Z"
 }
