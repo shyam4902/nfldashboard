@@ -1,7 +1,7 @@
 {
   "artifact": "nfl_stats",
   "season": 2026,
-  "generated_at": "2026-12-26T12:20:05Z",
+  "generated_at": "2026-12-28T12:20:06Z",
   "source": "Sleeper weekly stats API (api.sleeper.app/v1/stats/nfl/regular) — free, no key; names and team from the Sleeper player catalogue",
   "source_of_points": "schedule.json completed regular-season results",
   "season_kind": "actual",
@@ -15173,10 +15173,10 @@
       "rush_yards": 1900,
       "total_yards": 5606,
       "offensive_tds": 55,
-      "points_for": 427,
-      "points_against": 279,
+      "points_for": 436,
+      "points_against": 299,
       "yards_allowed": 4283,
-      "differential": 148
+      "differential": 137
     },
     {
       "team": "Dallas Cowboys",
@@ -15187,10 +15187,10 @@
       "rush_yards": 1525,
       "total_yards": 5259,
       "offensive_tds": 49,
-      "points_for": 408,
-      "points_against": 417,
+      "points_for": 432,
+      "points_against": 447,
       "yards_allowed": 5359,
-      "differential": -9
+      "differential": -15
     },
     {
       "team": "Carolina Panthers",
@@ -15201,10 +15201,24 @@
       "rush_yards": 1663,
       "total_yards": 5589,
       "offensive_tds": 50,
-      "points_for": 406,
-      "points_against": 374,
+      "points_for": 422,
+      "points_against": 380,
       "yards_allowed": 5067,
-      "differential": 32
+      "differential": 42
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "abbr": "CIN",
+      "division": "AFC North",
+      "games": 14,
+      "pass_yards": 4051,
+      "rush_yards": 1217,
+      "total_yards": 5268,
+      "offensive_tds": 44,
+      "points_for": 418,
+      "points_against": 339,
+      "yards_allowed": 4988,
+      "differential": 79
     },
     {
       "team": "Chicago Bears",
@@ -15221,6 +15235,20 @@
       "differential": 89
     },
     {
+      "team": "Jacksonville Jaguars",
+      "abbr": "JAX",
+      "division": "AFC South",
+      "games": 14,
+      "pass_yards": 3255,
+      "rush_yards": 1632,
+      "total_yards": 4887,
+      "offensive_tds": 41,
+      "points_for": 406,
+      "points_against": 257,
+      "yards_allowed": 4309,
+      "differential": 149
+    },
+    {
       "team": "Detroit Lions",
       "abbr": "DET",
       "division": "NFC North",
@@ -15235,34 +15263,6 @@
       "differential": 82
     },
     {
-      "team": "Cincinnati Bengals",
-      "abbr": "CIN",
-      "division": "AFC North",
-      "games": 14,
-      "pass_yards": 4051,
-      "rush_yards": 1217,
-      "total_yards": 5268,
-      "offensive_tds": 44,
-      "points_for": 377,
-      "points_against": 316,
-      "yards_allowed": 4988,
-      "differential": 61
-    },
-    {
-      "team": "Jacksonville Jaguars",
-      "abbr": "JAX",
-      "division": "AFC South",
-      "games": 14,
-      "pass_yards": 3255,
-      "rush_yards": 1632,
-      "total_yards": 4887,
-      "offensive_tds": 41,
-      "points_for": 376,
-      "points_against": 233,
-      "yards_allowed": 4309,
-      "differential": 143
-    },
-    {
       "team": "Seattle Seahawks",
       "abbr": "SEA",
       "division": "NFC West",
@@ -15275,6 +15275,20 @@
       "points_against": 245,
       "yards_allowed": 3537,
       "differential": 114
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "abbr": "KC",
+      "division": "AFC West",
+      "games": 14,
+      "pass_yards": 3550,
+      "rush_yards": 1746,
+      "total_yards": 5296,
+      "offensive_tds": 39,
+      "points_for": 358,
+      "points_against": 248,
+      "yards_allowed": 4172,
+      "differential": 110
     },
     {
       "team": "Denver Broncos",
@@ -15305,6 +15319,48 @@
       "differential": 21
     },
     {
+      "team": "Las Vegas Raiders",
+      "abbr": "LV",
+      "division": "AFC West",
+      "games": 14,
+      "pass_yards": 3517,
+      "rush_yards": 1234,
+      "total_yards": 4751,
+      "offensive_tds": 35,
+      "points_for": 355,
+      "points_against": 422,
+      "yards_allowed": 5293,
+      "differential": -67
+    },
+    {
+      "team": "New Orleans Saints",
+      "abbr": "NO",
+      "division": "NFC South",
+      "games": 14,
+      "pass_yards": 3315,
+      "rush_yards": 1435,
+      "total_yards": 4750,
+      "offensive_tds": 37,
+      "points_for": 352,
+      "points_against": 397,
+      "yards_allowed": 5023,
+      "differential": -45
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "abbr": "TB",
+      "division": "NFC South",
+      "games": 14,
+      "pass_yards": 2640,
+      "rush_yards": 2066,
+      "total_yards": 4706,
+      "offensive_tds": 34,
+      "points_for": 342,
+      "points_against": 332,
+      "yards_allowed": 4514,
+      "differential": 10
+    },
+    {
       "team": "Houston Texans",
       "abbr": "HOU",
       "division": "AFC South",
@@ -15317,20 +15373,6 @@
       "points_against": 309,
       "yards_allowed": 4534,
       "differential": 32
-    },
-    {
-      "team": "Las Vegas Raiders",
-      "abbr": "LV",
-      "division": "AFC West",
-      "games": 14,
-      "pass_yards": 3517,
-      "rush_yards": 1234,
-      "total_yards": 4751,
-      "offensive_tds": 35,
-      "points_for": 339,
-      "points_against": 412,
-      "yards_allowed": 5293,
-      "differential": -73
     },
     {
       "team": "Los Angeles Rams",
@@ -15347,32 +15389,46 @@
       "differential": 52
     },
     {
-      "team": "Kansas City Chiefs",
-      "abbr": "KC",
-      "division": "AFC West",
+      "team": "New York Jets",
+      "abbr": "NYJ",
+      "division": "AFC East",
       "games": 14,
-      "pass_yards": 3550,
-      "rush_yards": 1746,
-      "total_yards": 5296,
-      "offensive_tds": 39,
-      "points_for": 338,
-      "points_against": 239,
-      "yards_allowed": 4172,
-      "differential": 99
+      "pass_yards": 3256,
+      "rush_yards": 1552,
+      "total_yards": 4808,
+      "offensive_tds": 27,
+      "points_for": 335,
+      "points_against": 328,
+      "yards_allowed": 4560,
+      "differential": 7
     },
     {
-      "team": "Tampa Bay Buccaneers",
-      "abbr": "TB",
-      "division": "NFC South",
+      "team": "Baltimore Ravens",
+      "abbr": "BAL",
+      "division": "AFC North",
       "games": 14,
-      "pass_yards": 2640,
-      "rush_yards": 2066,
-      "total_yards": 4706,
+      "pass_yards": 3193,
+      "rush_yards": 1722,
+      "total_yards": 4915,
       "offensive_tds": 34,
-      "points_for": 316,
-      "points_against": 323,
-      "yards_allowed": 4514,
-      "differential": -7
+      "points_for": 333,
+      "points_against": 386,
+      "yards_allowed": 4635,
+      "differential": -53
+    },
+    {
+      "team": "Washington Commanders",
+      "abbr": "WAS",
+      "division": "NFC East",
+      "games": 14,
+      "pass_yards": 3008,
+      "rush_yards": 1726,
+      "total_yards": 4734,
+      "offensive_tds": 32,
+      "points_for": 325,
+      "points_against": 338,
+      "yards_allowed": 4888,
+      "differential": -13
     },
     {
       "team": "New England Patriots",
@@ -15384,9 +15440,9 @@
       "total_yards": 4951,
       "offensive_tds": 36,
       "points_for": 314,
-      "points_against": 306,
+      "points_against": 340,
       "yards_allowed": 4704,
-      "differential": 8
+      "differential": -26
     },
     {
       "team": "New York Giants",
@@ -15403,60 +15459,18 @@
       "differential": -14
     },
     {
-      "team": "New Orleans Saints",
-      "abbr": "NO",
-      "division": "NFC South",
+      "team": "Indianapolis Colts",
+      "abbr": "IND",
+      "division": "AFC South",
       "games": 14,
-      "pass_yards": 3315,
-      "rush_yards": 1435,
-      "total_yards": 4750,
-      "offensive_tds": 37,
-      "points_for": 311,
-      "points_against": 381,
-      "yards_allowed": 5023,
-      "differential": -70
-    },
-    {
-      "team": "Baltimore Ravens",
-      "abbr": "BAL",
-      "division": "AFC North",
-      "games": 14,
-      "pass_yards": 3193,
-      "rush_yards": 1722,
-      "total_yards": 4915,
-      "offensive_tds": 34,
-      "points_for": 310,
-      "points_against": 366,
-      "yards_allowed": 4635,
-      "differential": -56
-    },
-    {
-      "team": "Washington Commanders",
-      "abbr": "WAS",
-      "division": "NFC East",
-      "games": 14,
-      "pass_yards": 3008,
-      "rush_yards": 1726,
-      "total_yards": 4734,
-      "offensive_tds": 32,
-      "points_for": 308,
-      "points_against": 328,
-      "yards_allowed": 4888,
-      "differential": -20
-    },
-    {
-      "team": "New York Jets",
-      "abbr": "NYJ",
-      "division": "AFC East",
-      "games": 14,
-      "pass_yards": 3256,
-      "rush_yards": 1552,
-      "total_yards": 4808,
-      "offensive_tds": 27,
-      "points_for": 301,
-      "points_against": 328,
-      "yards_allowed": 4560,
-      "differential": -27
+      "pass_yards": 2535,
+      "rush_yards": 1746,
+      "total_yards": 4281,
+      "offensive_tds": 28,
+      "points_for": 305,
+      "points_against": 392,
+      "yards_allowed": 4817,
+      "differential": -87
     },
     {
       "team": "Tennessee Titans",
@@ -15467,24 +15481,24 @@
       "rush_yards": 1513,
       "total_yards": 4518,
       "offensive_tds": 30,
-      "points_for": 288,
-      "points_against": 392,
+      "points_for": 298,
+      "points_against": 408,
       "yards_allowed": 5319,
-      "differential": -104
+      "differential": -110
     },
     {
-      "team": "Indianapolis Colts",
-      "abbr": "IND",
-      "division": "AFC South",
+      "team": "Cleveland Browns",
+      "abbr": "CLE",
+      "division": "AFC North",
       "games": 14,
-      "pass_yards": 2535,
-      "rush_yards": 1746,
-      "total_yards": 4281,
-      "offensive_tds": 28,
-      "points_for": 282,
-      "points_against": 351,
-      "yards_allowed": 4817,
-      "differential": -69
+      "pass_yards": 3339,
+      "rush_yards": 1495,
+      "total_yards": 4834,
+      "offensive_tds": 26,
+      "points_for": 288,
+      "points_against": 303,
+      "yards_allowed": 4415,
+      "differential": -15
     },
     {
       "team": "Minnesota Vikings",
@@ -15495,10 +15509,10 @@
       "rush_yards": 1437,
       "total_yards": 4441,
       "offensive_tds": 27,
-      "points_for": 278,
-      "points_against": 228,
+      "points_for": 288,
+      "points_against": 245,
       "yards_allowed": 3926,
-      "differential": 50
+      "differential": 43
     },
     {
       "team": "Pittsburgh Steelers",
@@ -15509,10 +15523,38 @@
       "rush_yards": 1433,
       "total_yards": 4544,
       "offensive_tds": 26,
-      "points_for": 276,
-      "points_against": 256,
+      "points_for": 282,
+      "points_against": 272,
       "yards_allowed": 4173,
-      "differential": 20
+      "differential": 10
+    },
+    {
+      "team": "Arizona Cardinals",
+      "abbr": "ARI",
+      "division": "NFC West",
+      "games": 14,
+      "pass_yards": 3113,
+      "rush_yards": 1433,
+      "total_yards": 4546,
+      "offensive_tds": 26,
+      "points_for": 277,
+      "points_against": 464,
+      "yards_allowed": 4823,
+      "differential": -187
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "abbr": "LAC",
+      "division": "AFC West",
+      "games": 14,
+      "pass_yards": 2807,
+      "rush_yards": 1608,
+      "total_yards": 4415,
+      "offensive_tds": 26,
+      "points_for": 274,
+      "points_against": 390,
+      "yards_allowed": 4924,
+      "differential": -116
     },
     {
       "team": "Philadelphia Eagles",
@@ -15529,20 +15571,6 @@
       "differential": -109
     },
     {
-      "team": "Cleveland Browns",
-      "abbr": "CLE",
-      "division": "AFC North",
-      "games": 14,
-      "pass_yards": 3339,
-      "rush_yards": 1495,
-      "total_yards": 4834,
-      "offensive_tds": 26,
-      "points_for": 268,
-      "points_against": 280,
-      "yards_allowed": 4415,
-      "differential": -12
-    },
-    {
       "team": "Atlanta Falcons",
       "abbr": "ATL",
       "division": "NFC South",
@@ -15551,38 +15579,10 @@
       "rush_yards": 1695,
       "total_yards": 4734,
       "offensive_tds": 30,
-      "points_for": 262,
-      "points_against": 354,
+      "points_for": 271,
+      "points_against": 380,
       "yards_allowed": 4887,
-      "differential": -92
-    },
-    {
-      "team": "Arizona Cardinals",
-      "abbr": "ARI",
-      "division": "NFC West",
-      "games": 14,
-      "pass_yards": 3113,
-      "rush_yards": 1433,
-      "total_yards": 4546,
-      "offensive_tds": 26,
-      "points_for": 261,
-      "points_against": 423,
-      "yards_allowed": 4823,
-      "differential": -162
-    },
-    {
-      "team": "Los Angeles Chargers",
-      "abbr": "LAC",
-      "division": "AFC West",
-      "games": 14,
-      "pass_yards": 2807,
-      "rush_yards": 1608,
-      "total_yards": 4415,
-      "offensive_tds": 26,
-      "points_for": 252,
-      "points_against": 370,
-      "yards_allowed": 4924,
-      "differential": -118
+      "differential": -109
     },
     {
       "team": "Miami Dolphins",
@@ -15593,10 +15593,10 @@
       "rush_yards": 1424,
       "total_yards": 4016,
       "offensive_tds": 21,
-      "points_for": 209,
-      "points_against": 371,
+      "points_for": 229,
+      "points_against": 393,
       "yards_allowed": 4699,
-      "differential": -162
+      "differential": -164
     }
   ],
   "unmatched_team_codes": []
