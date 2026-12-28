@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "total_weeks": 18,
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -3317,11 +3317,11 @@
       "city": "",
       "kickoff_utc": "2026-12-27T21:05:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 3,
+      "winner": "Las Vegas Raiders",
+      "away_score": 10,
       "home_score": 16,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-27-SF-KC",
@@ -3331,11 +3331,11 @@
       "city": "",
       "kickoff_utc": "2026-12-27T21:25:00Z",
       "tv": "",
-      "winner": null,
+      "winner": "Kansas City Chiefs",
       "away_score": 9,
-      "home_score": 13,
+      "home_score": 20,
       "week": 16,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2026-12-27-JAX-DAL",
@@ -3346,9 +3346,10 @@
       "kickoff_utc": "2026-12-28T01:20:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "away_score": 7,
+      "home_score": 0,
+      "week": 16,
+      "status": "in_progress"
     },
     {
       "game_id": "2026-12-28-NYG-DET",
@@ -3780,5 +3781,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-27T23:40:20.706Z"
+  "scores_synced_at": "2026-12-28T01:37:21.389Z"
 }
