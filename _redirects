@@ -22,6 +22,10 @@
 /com.nfldashboard.rostersync.plist / 302
 /nfl_rosters_2026.txt / 302
 /schedule-redesign.html / 302
+
+# Mike Clay projections: not ours to share and no page reads them (2026-12-29)
+/clay_projections_2026.json / 302
+/data/shared/clay_projections_2026.json / 302
 /home-redesign.html / 302
 
 # Root data scripts and tests (all internal tooling; the UI is single-file)
