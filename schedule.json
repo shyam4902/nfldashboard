@@ -3359,10 +3359,11 @@
       "city": "",
       "kickoff_utc": "2026-12-29T01:15:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 16
+      "winner": "Detroit Lions",
+      "away_score": 10,
+      "home_score": 17,
+      "week": 16,
+      "status": "final"
     },
     {
       "game_id": "2026-12-31-BAL-CIN",
@@ -3781,5 +3782,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-28T05:56:57.354Z"
+  "scores_synced_at": "2026-12-29T08:04:54.177Z"
 }
