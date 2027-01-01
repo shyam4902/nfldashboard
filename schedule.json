@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 17,
   "total_weeks": 18,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
@@ -3374,9 +3374,10 @@
       "kickoff_utc": "2027-01-01T01:15:00Z",
       "tv": "",
       "winner": null,
-      "away_score": null,
-      "home_score": null,
-      "week": 17
+      "away_score": 27,
+      "home_score": 23,
+      "week": 17,
+      "status": "in_progress"
     },
     {
       "game_id": "2027-01-02-WAS-JAX",
@@ -3782,5 +3783,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2026-12-29T08:04:54.177Z"
+  "scores_synced_at": "2027-01-01T03:42:24.876Z"
 }
