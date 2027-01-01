@@ -3373,11 +3373,11 @@
       "city": "",
       "kickoff_utc": "2027-01-01T01:15:00Z",
       "tv": "",
-      "winner": null,
-      "away_score": 27,
-      "home_score": 23,
+      "winner": "Cincinnati Bengals",
+      "away_score": 30,
+      "home_score": 37,
       "week": 17,
-      "status": "in_progress"
+      "status": "final"
     },
     {
       "game_id": "2027-01-02-WAS-JAX",
@@ -3783,5 +3783,5 @@
       "week": 18
     }
   ],
-  "scores_synced_at": "2027-01-01T03:42:24.876Z"
+  "scores_synced_at": "2027-01-01T12:31:55.981Z"
 }
