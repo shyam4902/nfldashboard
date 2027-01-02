@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 17,
   "total_weeks": 18,
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "source": "nflverse games.csv (matchups, kickoffs, stadiums); Week 1 enriched with TV/city",
   "games": [
     {
